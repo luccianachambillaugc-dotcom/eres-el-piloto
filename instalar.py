@@ -76,6 +76,6 @@ else:
     chrome = any((r / "Google Chrome.app").exists() for r in (Path("/Applications"), Path.home() / "Applications"))
 print("   ✅ Chrome" if chrome else "   ⚠️  no encontré Chrome: https://www.google.com/chrome/")
 
-print("\n🛫 Listo. Cierra y abre Claude Code, y escribe: Soy el piloto" if not falta
+print("\n🛫 Listo. Abre una sesión nueva en tu proyecto y escribe: Soy el piloto" if not falta
       else "\n🔧 Falta esto (después vuelve a correr el instalador):\n   - " + "\n   - ".join(falta))
 sys.exit(1 if falta else 0)

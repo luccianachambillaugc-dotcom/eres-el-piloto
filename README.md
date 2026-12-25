@@ -6,16 +6,17 @@ Crea un video con IA empezando por la investigación. Claude maneja las herramie
 
 ## Instálalo (una sola vez)
 
-1. Abre **Claude Code** en tu Mac o Windows.
-2. Copia y pega este mensaje:
+1. Crea una carpeta para tu video. Por ejemplo: `Mi video`.
+2. Abre **Claude Code**, elige **Local** y esa carpeta: ese es tu proyecto.
+3. Copia y pega este mensaje:
 
 ```
 Instala el paquete «Eres el piloto» en mi computadora desde https://github.com/luccianachambillaugc-dotcom/eres-el-piloto
-Guárdalo en Documentos/eres-el-piloto, lee su archivo CLAUDE.md y sigue los pasos.
+Descárgalo dentro de este proyecto, en la carpeta eres-el-piloto. Lee su archivo CLAUDE.md y sigue los pasos.
 ```
 
-3. Cierra y vuelve a abrir Claude Code.
-4. Escribe: **Soy el piloto**.
+4. Abre una sesión nueva en el mismo proyecto.
+5. Escribe: **Soy el piloto**.
 
 ## Qué trae
 
@@ -41,6 +42,6 @@ Guárdalo en Documentos/eres-el-piloto, lee su archivo CLAUDE.md y sigue los pas
 2. Descomprime la carpeta y ábrela en Claude Code.
 3. Escribe: **Lee CLAUDE.md e instálame el paquete**.
 
-La pizarra de la clase es el archivo `index.html`: ábrelo con doble clic.
+La clase es el archivo `index.html`: ábrelo con doble clic. Arriba eliges **Pizarra** (horizontal) o **Guía** (vertical).
 
 Hecho por Lucciana Chambilla · Crea IA+ Ads
