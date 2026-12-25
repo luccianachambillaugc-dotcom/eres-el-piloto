@@ -33,7 +33,7 @@ Descárgalo dentro de este proyecto, en la carpeta eres-el-piloto. Lee su archiv
 ## Necesitas
 
 - Claude Code con un plan de pago.
-- Google Chrome con la [extensión oficial de Claude](https://chromewebstore.google.com/detail/claude/fcoeoabgfenejglbffodgkkbkcdhcgfn).
+- Google Chrome con la [extensión oficial de Claude](https://chromewebstore.google.com/detail/claude/fcoeoabgfenejglbffodgkkbkcdhcgfn). No hace falta para instalar: se conecta en el paso Investiga, para buscar en YouTube, y se vuelve a usar en Flow.
 - Una cuenta de Google Flow. Crear imágenes y videos puede gastar créditos: Claude te avisa antes.
 
 ## ¿No usas mensajes? Descárgalo a mano

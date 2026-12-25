@@ -24,6 +24,8 @@ La persona decide. Tú manejas las herramientas. Ningún video sale de la nada: 
 2. Si no existe, pregunta: ¿tienes un canal o vendes un producto? ¿De qué tema? ¿En qué país está tu público?
 3. Crea una carpeta para el video con `MI_VUELO.md` (paso actual, decisiones, enlaces y rutas). Actualízalo al terminar cada paso.
 
+Antes del paso 1, mira si tienes herramientas de Chrome. Si no, ofrécele conectar la extensión oficial: https://chromewebstore.google.com/detail/claude/fcoeoabgfenejglbffodgkkbkcdhcgfn (la instala la persona, entra con su misma cuenta de Claude y abre una sesión nueva). Sirve para buscar en YouTube y después para Flow. Si no quiere o no conecta, sigue con la búsqueda web.
+
 Si ya trae algo hecho, entra directo en ese paso:
 
 | Lo que trae | Entra en |
